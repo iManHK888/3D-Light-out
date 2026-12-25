@@ -1,0 +1,23 @@
+{
+  "name": "lights-out-3d-100",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Photorealistic physical 3D Lights Out game with 100 verified levels, three selectable hardware casings, Tech Blue LED lighting, and dedicated desktop & mobile editions.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.2.4"
+  }
+}
